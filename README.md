@@ -112,7 +112,7 @@
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=VictorLipinski&layout=compact&langs_count=6&custom_title=Linguagens%20nos%20reposit%C3%B3rios&bg_color=00000000&border_color=8FA3B8&title_color=3B82C4&text_color=7D8590" alt="Linguagens mais presentes nos repositórios públicos">
 </p>
 
-<p align="center"><img  src="https://raw.githubusercontent.com/victorlipinski/victorlipinski/pacman-output/pacman-contribution-graph-dark.svg" width="100%" alt="Pacman contribution graph"></p>
+<p align="center"><img  src="https://raw.githubusercontent.com/VictorLipinski/VictorLipinski/output/pacman-contribution-graph-dark.svg" width="100%" alt="Pacman contribution graph"></p>
 
 <br>
   
@@ -132,4 +132,3 @@ Outros jeitos de reparar em padrões.</sub>
 <samp>⋅ ✦ ⋅</samp>
 
 </div>
-
